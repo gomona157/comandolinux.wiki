@@ -1,13 +1,13 @@
-`Welcome to the CadernoLinux wiki!`
+# Welcome to the CadernoLinux wiki!
 
-# Navegar entre pastas (entrar, sair, voltar); Comando CD 
+`Navegar entre pastas (entrar, sair, voltar); Comando CD `
 
-# Criar pastas; Comando MKDIR 
+`Criar pastas; Comando MKDIR `
 
-# Deletar pastas; Comando RMDIR 
+`Deletar pastas; Comando RMDIR `
 
-# Exibir arquivos; Comando LS 
+`Exibir arquivos; Comando LS `
 
-# Copiar arquivos; Comando CP 
+`Copiar arquivos; Comando CP `
 
-# Mover arquivos; Comando MV 
+`Mover arquivos; Comando MV `
